@@ -1,0 +1,922 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neda Vaheb — Frontend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Vazirmatn:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav class="nav">
+      <span class="nav-logo">NV</span>
+      <div class="nav-links">
+        <a href="#about" data-fa="درباره من" data-en="About">درباره من</a>
+        <a href="#skills" data-fa="مهارت‌ها" data-en="Skills">مهارت‌ها</a>
+        <a href="#work" data-fa="سوابق" data-en="Work">سوابق</a>
+        <a href="#projects" data-fa="پروژه‌ها" data-en="Projects">پروژه‌ها</a>
+        <a href="#contact" data-fa="تماس" data-en="Contact">تماس</a>
+        <button class="lang-toggle" id="langToggle">EN</button>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="about">
+      <div class="hero-inner">
+        <div class="hero-eyebrow">
+          <span class="dot"></span>
+          <span data-fa="برنامه‌نویس فرانت‌اند" data-en="Frontend Developer"
+            >برنامه‌نویس فرانت‌اند</span
+          >
+        </div>
+        <h1 class="hero-name">
+          <span class="name-fa">ندا واهب</span>
+          <span class="name-en" style="display: none">Neda Vaheb</span>
+        </h1>
+        <p
+          class="hero-bio"
+          data-fa="مهندس فرانت‌اند با بیش از چهار سال تجربه در توسعه‌ی وب‌اپلیکیشن‌های مدرن با React، Next.js و TypeScript. علاقه‌مند به توسعه مبتنی بر هوش مصنوعی و ارتقای تجربه کاربری."
+        >
+          مهندس فرانت‌اند با بیش از چهار سال تجربه در توسعه‌ی وب‌اپلیکیشن‌های
+          مدرن با React، Next.js و TypeScript. علاقه‌مند به توسعه مبتنی بر هوش
+          مصنوعی و ارتقای تجربه کاربری.
+        </p>
+        <div class="hero-actions">
+          <a
+            href="#contact"
+            class="btn-primary"
+            data-fa="تماس با من"
+            data-en="Get in touch"
+            >تماس با من</a
+          >
+          <a
+            href="#work"
+            class="btn-ghost"
+            data-fa="مشاهده سوابق"
+            data-en="View work"
+            >مشاهده سوابق</a
+          >
+        </div>
+      </div>
+
+      <!-- HERO VISUAL -->
+      <div class="hero-visual" aria-hidden="true">
+        <svg
+          class="hero-svg"
+          viewBox="0 0 480 420"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <!-- Soft background blob -->
+          <ellipse
+            cx="240"
+            cy="210"
+            rx="210"
+            ry="190"
+            fill="#F7EDE9"
+            opacity="0.6"
+          />
+
+          <!-- Browser window frame -->
+          <rect
+            x="60"
+            y="60"
+            width="360"
+            height="240"
+            rx="14"
+            fill="white"
+            stroke="#E8C4B8"
+            stroke-width="1.5"
+          />
+          <!-- Browser top bar -->
+          <rect x="60" y="60" width="360" height="36" rx="14" fill="#F2EEE9" />
+          <rect x="60" y="82" width="360" height="14" fill="#F2EEE9" />
+          <!-- Traffic lights -->
+          <circle cx="88" cy="78" r="5" fill="#F4C5B8" />
+          <circle cx="106" cy="78" r="5" fill="#F4D9B0" />
+          <circle cx="124" cy="78" r="5" fill="#C8E0C8" />
+          <!-- Address bar -->
+          <rect
+            x="155"
+            y="70"
+            width="200"
+            height="16"
+            rx="8"
+            fill="white"
+            stroke="#E8C4B8"
+            stroke-width="1"
+          />
+          <text
+            x="255"
+            y="82"
+            text-anchor="middle"
+            font-family="DM Sans, monospace"
+            font-size="8"
+            fill="#C9A89A"
+          >
+            neda-vaheb.vercel.app
+          </text>
+
+          <!-- Code lines inside browser -->
+          <g opacity="0.85">
+            <!-- Line 1 - pink keyword -->
+            <rect x="80" y="115" width="28" height="6" rx="3" fill="#E8C4B8" />
+            <rect
+              x="114"
+              y="115"
+              width="48"
+              height="6"
+              rx="3"
+              fill="#C9A89A"
+              opacity="0.5"
+            />
+            <rect
+              x="168"
+              y="115"
+              width="16"
+              height="6"
+              rx="3"
+              fill="#D4B5A8"
+              opacity="0.4"
+            />
+
+            <!-- Line 2 - indented -->
+            <rect
+              x="96"
+              y="129"
+              width="20"
+              height="6"
+              rx="3"
+              fill="#C9A89A"
+              opacity="0.6"
+            />
+            <rect
+              x="122"
+              y="129"
+              width="60"
+              height="6"
+              rx="3"
+              fill="#1A1A1A"
+              opacity="0.12"
+            />
+            <rect
+              x="188"
+              y="129"
+              width="30"
+              height="6"
+              rx="3"
+              fill="#C9A89A"
+              opacity="0.4"
+            />
+
+            <!-- Line 3 -->
+            <rect
+              x="96"
+              y="143"
+              width="44"
+              height="6"
+              rx="3"
+              fill="#E8C4B8"
+              opacity="0.7"
+            />
+            <rect
+              x="146"
+              y="143"
+              width="10"
+              height="6"
+              rx="3"
+              fill="#1A1A1A"
+              opacity="0.1"
+            />
+            <rect
+              x="162"
+              y="143"
+              width="72"
+              height="6"
+              rx="3"
+              fill="#1A1A1A"
+              opacity="0.12"
+            />
+
+            <!-- Line 4 - highlighted line -->
+            <rect
+              x="80"
+              y="157"
+              width="220"
+              height="10"
+              rx="3"
+              fill="#F7EDE9"
+            />
+            <rect x="96" y="160" width="16" height="4" rx="2" fill="#C9A89A" />
+            <rect
+              x="118"
+              y="160"
+              width="80"
+              height="4"
+              rx="2"
+              fill="#1A1A1A"
+              opacity="0.15"
+            />
+
+            <!-- Line 5 -->
+            <rect
+              x="96"
+              y="175"
+              width="36"
+              height="6"
+              rx="3"
+              fill="#E8C4B8"
+              opacity="0.6"
+            />
+            <rect
+              x="138"
+              y="175"
+              width="50"
+              height="6"
+              rx="3"
+              fill="#1A1A1A"
+              opacity="0.1"
+            />
+
+            <!-- Line 6 -->
+            <rect
+              x="80"
+              y="189"
+              width="14"
+              height="6"
+              rx="3"
+              fill="#C9A89A"
+              opacity="0.5"
+            />
+
+            <!-- Line 7 blank then comment -->
+            <rect
+              x="80"
+              y="203"
+              width="120"
+              height="6"
+              rx="3"
+              fill="#1A1A1A"
+              opacity="0.06"
+            />
+
+            <!-- Line 8 -->
+            <rect x="80" y="217" width="28" height="6" rx="3" fill="#E8C4B8" />
+            <rect
+              x="114"
+              y="217"
+              width="90"
+              height="6"
+              rx="3"
+              fill="#1A1A1A"
+              opacity="0.1"
+            />
+            <rect
+              x="210"
+              y="217"
+              width="30"
+              height="6"
+              rx="3"
+              fill="#C9A89A"
+              opacity="0.4"
+            />
+
+            <!-- Line 9 -->
+            <rect
+              x="96"
+              y="231"
+              width="56"
+              height="6"
+              rx="3"
+              fill="#1A1A1A"
+              opacity="0.1"
+            />
+            <rect
+              x="158"
+              y="231"
+              width="40"
+              height="6"
+              rx="3"
+              fill="#E8C4B8"
+              opacity="0.5"
+            />
+
+            <!-- Line 10 -->
+            <rect
+              x="80"
+              y="245"
+              width="20"
+              height="6"
+              rx="3"
+              fill="#C9A89A"
+              opacity="0.4"
+            />
+            <rect
+              x="106"
+              y="245"
+              width="70"
+              height="6"
+              rx="3"
+              fill="#1A1A1A"
+              opacity="0.08"
+            />
+          </g>
+
+          <!-- Floating card — React component -->
+          <g
+            class="float-card"
+            style="animation: floatUp 4s ease-in-out infinite"
+          >
+            <rect
+              x="290"
+              y="185"
+              width="130"
+              height="76"
+              rx="10"
+              fill="white"
+              stroke="#E8C4B8"
+              stroke-width="1.2"
+              filter="url(#shadow)"
+            />
+            <text
+              x="305"
+              y="205"
+              font-family="DM Sans, monospace"
+              font-size="8"
+              fill="#C9A89A"
+              font-weight="500"
+            >
+              ⚛ component
+            </text>
+            <rect
+              x="305"
+              y="212"
+              width="60"
+              height="4"
+              rx="2"
+              fill="#E8C4B8"
+              opacity="0.7"
+            />
+            <rect
+              x="305"
+              y="220"
+              width="90"
+              height="4"
+              rx="2"
+              fill="#1A1A1A"
+              opacity="0.1"
+            />
+            <rect
+              x="305"
+              y="228"
+              width="70"
+              height="4"
+              rx="2"
+              fill="#1A1A1A"
+              opacity="0.08"
+            />
+            <rect
+              x="305"
+              y="238"
+              width="45"
+              height="14"
+              rx="7"
+              fill="#F7EDE9"
+              stroke="#E8C4B8"
+              stroke-width="1"
+            />
+            <text
+              x="327"
+              y="248"
+              text-anchor="middle"
+              font-family="DM Sans, monospace"
+              font-size="7"
+              fill="#C9A89A"
+            >
+              render
+            </text>
+          </g>
+
+          <!-- Floating tag — performance badge -->
+          <g style="animation: floatDown 3.5s ease-in-out infinite 0.8s">
+            <rect
+              x="52"
+              y="240"
+              width="96"
+              height="36"
+              rx="10"
+              fill="white"
+              stroke="#E8C4B8"
+              stroke-width="1.2"
+              filter="url(#shadow)"
+            />
+            <text
+              x="100"
+              y="256"
+              text-anchor="middle"
+              font-family="DM Sans, sans-serif"
+              font-size="9"
+              fill="#C9A89A"
+              font-weight="500"
+            >
+              ⚡ Performance
+            </text>
+            <text
+              x="100"
+              y="269"
+              text-anchor="middle"
+              font-family="DM Sans, monospace"
+              font-size="9"
+              fill="#1A1A1A"
+              font-weight="600"
+              opacity="0.7"
+            >
+              +24% faster
+            </text>
+          </g>
+
+          <!-- Small rose accent circles -->
+          <circle cx="420" cy="90" r="22" fill="#E8C4B8" opacity="0.3" />
+          <circle cx="410" cy="340" r="14" fill="#C9A89A" opacity="0.2" />
+          <circle cx="58" cy="330" r="8" fill="#E8C4B8" opacity="0.4" />
+          <circle cx="440" cy="200" r="5" fill="#C9A89A" opacity="0.5" />
+
+          <!-- Sparkle dots -->
+          <circle cx="360" cy="52" r="3" fill="#C9A89A" opacity="0.6" />
+          <circle cx="376" cy="46" r="2" fill="#E8C4B8" opacity="0.5" />
+          <circle cx="368" cy="38" r="1.5" fill="#C9A89A" opacity="0.4" />
+
+          <defs>
+            <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+              <feDropShadow
+                dx="0"
+                dy="4"
+                stdDeviation="8"
+                flood-color="#C9A89A"
+                flood-opacity="0.15"
+              />
+            </filter>
+          </defs>
+        </svg>
+      </div>
+
+      <div class="hero-scroll">
+        <span class="scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section-title" data-fa="مهارت‌ها" data-en="Skills">
+          مهارت‌ها
+        </h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3
+              class="skill-label"
+              data-fa="زبان‌ها و فریمورک‌ها"
+              data-en="Languages & Frameworks"
+            >
+              زبان‌ها و فریمورک‌ها
+            </h3>
+            <div class="tags">
+              <span class="tag">React.js</span>
+              <span class="tag">Next.js</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3
+              class="skill-label"
+              data-fa="استایل و UI"
+              data-en="Styling & UI"
+            >
+              استایل و UI
+            </h3>
+            <div class="tags">
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">ShadCN</span>
+              <span class="tag">Mantine UI</span>
+              <span class="tag">WordPress</span>
+              <span class="tag">WooCommerce</span>
+              <span class="tag">Elementor</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3
+              class="skill-label"
+              data-fa="ابزارها و همکاری"
+              data-en="Tools & Collaboration"
+            >
+              ابزارها و همکاری
+            </h3>
+            <div class="tags">
+              <span class="tag">Git</span>
+              <span class="tag">Figma</span>
+              <span class="tag">Product Communication</span>
+              <span class="tag">Agile Workflows</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section section-tinted" id="work">
+      <div class="container">
+        <h2 class="section-title" data-fa="سوابق کاری" data-en="Experience">
+          سوابق کاری
+        </h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-meta">
+              <span
+                class="timeline-date"
+                data-fa="در حال فعالیت"
+                data-en="Current"
+                >در حال فعالیت</span
+              >
+            </div>
+            <div class="timeline-content">
+              <h3
+                class="timeline-role"
+                data-fa="برنامه‌نویس فرانت‌اند — استارتاپ سلتوری"
+                data-en="Frontend Developer — Seltori Startup"
+              >
+                برنامه‌نویس فرانت‌اند — استارتاپ سلتوری
+              </h3>
+              <p
+                class="timeline-desc"
+                data-fa="پلتفرم حمل و نقل | دورکار و پروژه‌ای"
+                data-en="Transportation Platform | Remote & Project-based"
+              >
+                پلتفرم حمل و نقل | دورکار و پروژه‌ای
+              </p>
+              <ul class="timeline-list">
+                <li
+                  data-fa="بهینه‌سازی ۲۴٪ زمان بارگذاری از طریق Code Splitting و lazy loading"
+                  data-en="24% improvement in load time via Code Splitting and lazy loading"
+                >
+                  بهینه‌سازی ۲۴٪ زمان بارگذاری از طریق Code Splitting و lazy
+                  loading
+                </li>
+                <li
+                  data-fa="توسعه چارچوب جامع تست خودکار برای افزایش پایداری محصول"
+                  data-en="Built a comprehensive automated testing framework for product stability"
+                >
+                  توسعه چارچوب جامع تست خودکار برای افزایش پایداری محصول
+                </li>
+                <li
+                  data-fa="همکاری با تیم بک‌اند برای طراحی و پیاده‌سازی API‌های بهینه"
+                  data-en="Collaborated with backend team to design and implement optimized APIs"
+                >
+                  همکاری با تیم بک‌اند برای طراحی و پیاده‌سازی API‌های بهینه
+                </li>
+                <li
+                  data-fa="پیاده‌سازی بهترین تجربه کاربری در همکاری مستمر با تیم طراحی"
+                  data-en="Implemented best UX practices in continuous collaboration with design team"
+                >
+                  پیاده‌سازی بهترین تجربه کاربری در همکاری مستمر با تیم طراحی
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">۱۳۹۵ – ۱۳۹۹</span>
+            </div>
+            <div class="timeline-content">
+              <h3
+                class="timeline-role"
+                data-fa="برنامه‌نویس فرانت‌اند — رهام وب"
+                data-en="Frontend Developer — Rohamweb"
+              >
+                برنامه‌نویس فرانت‌اند — رهام وب
+              </h3>
+              <p
+                class="timeline-desc"
+                data-fa="شرکت طراحی سایت، طراحی اپلیکیشن، پشتیبانی و سئو"
+                data-en="Web Design, App Design, Support & SEO Company"
+              >
+                شرکت طراحی سایت، طراحی اپلیکیشن، پشتیبانی و سئو
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section-title" data-fa="پروژه‌ها" data-en="Projects">
+          پروژه‌ها
+        </h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-top">
+              <span class="project-tag">Next.js</span>
+            </div>
+            <a
+              href="https://rohamweb.com"
+              class="project-link"
+              target="_blank"
+              rel="noopener"
+            >
+              <h3
+                class="project-name"
+                data-fa="رهام وب"
+                data-en="Roham Web"
+              >
+               رهام وب
+              </h3>
+              <p
+                class="project-desc"
+                data-fa="شرکت طراحی سایت"
+                data-en="web Designer Company"
+              >
+               شرکت طراحی سایت 
+              </p>
+            </a>
+          
+          </div>
+          <div class="project-card">
+            <div class="project-top">
+              <span class="project-tag">Next.js</span>
+            </div>
+            <a
+              href="https://brandpeik.app/"
+              class="project-link"
+              target="_blank"
+              rel="noopener"
+            >
+              <h3
+                class="project-name"
+                data-fa="برند پیک"
+                data-en="brandpeik"
+              >
+            برند پیک
+              </h3>
+              <p
+                class="project-desc"
+                data-fa="                فروشگاه آنلاین کامل با استفاده از Next.js، Tailwind CSS "
+                data-en="Full e-commerce store built with Next.js, Tailwind CSS "
+              >
+                              فروشگاه آنلاین کامل با استفاده از Next.js، Tailwind CSS 
+
+              </p>
+            </a>
+          
+          </div>
+
+          <div class="project-card">
+            <div class="project-top">
+              <span class="project-tag">Next.js · Tailwind · ShadCN</span>
+            </div>
+            <a
+              href="https://sport-shopping-nv-a9kz.vercel.app/"
+              class="project-link"
+              target="_blank"
+              rel="noopener"
+            >
+              <h3
+                class="project-name"
+                data-fa="فروشگاه لوازم ورزشی (در حال انجام)"
+                data-en="Sports Equipment Store(in progress)"
+              >
+                فروشگاه لوازم ورزشی
+              </h3>
+              <p
+                class="project-desc"
+                data-fa="فروشگاه آنلاین کامل با استفاده از Next.js، Tailwind CSS و ShadCN"
+                data-en="Full e-commerce store built with Next.js, Tailwind CSS and ShadCN"
+              >
+                فروشگاه آنلاین کامل با استفاده از Next.js، Tailwind CSS و ShadCN
+              </p>
+            </a>
+            <a
+              href="https://github.com/neda-vaheb"
+              class="project-link"
+              target="_blank"
+              rel="noopener"
+              data-fa="مشاهده در GitHub ↗"
+              data-en="View on GitHub ↗"
+              >مشاهده در GitHub ↗</a
+            >
+          </div>
+
+          <div class="project-card">
+            <div class="project-top">
+              <span class="project-tag">React · Full Stack</span>
+            </div>
+            <a
+              href="https://real-state-full-stack-next-vq5t.vercel.app/"
+              class="project-link"
+              target="_blank"
+              rel="noopener"
+            >
+              <h3
+                class="project-name"
+                data-fa="پروژه فول استک املاک (در حال انجام)"
+                data-en="Real Estate Full Stack App (in progress)"
+              >
+                پروژه فول استک املاک
+              </h3>
+              <p
+                class="project-desc"
+                data-fa="پلتفرم مدیریت و جستجوی ملک در حال توسعه"
+                data-en="Property management and search platform under development "
+              >
+                پلتفرم مدیریت و جستجوی ملک در حال توسعه
+              </p>
+            </a>
+            <a
+              href="https://github.com/neda-vaheb"
+              class="project-link"
+              target="_blank"
+              rel="noopener"
+              data-fa="مشاهده در GitHub ↗"
+              data-en="View on GitHub ↗"
+              >مشاهده در GitHub ↗</a
+            >
+          </div>
+
+          <div class="project-card">
+            <div class="project-top">
+              <span class="project-tag">React · UX</span>
+            </div>
+              <a
+              href="https://food-app-gilt-zeta.vercel.app"
+              class="project-link"
+              target="_blank"
+              rel="noopener"
+            >
+            <h3
+              class="project-name"
+              data-fa="Mehmoni — پلتفرم رزرو (در حال انجام)"
+              data-en="Mehmoni — Booking Platform (in progress)"
+            >
+              Mehmoni — پلتفرم رزرو
+            </h3>
+            <p
+              class="project-desc"
+              data-fa="اپلیکیشن رزرو و اجاره اقامتگاه در حال توسعه"
+              data-en="Accommodation booking and rental app under development"
+            >
+              اپلیکیشن رزرو و اجاره اقامتگاه در حال توسعه
+            </p>
+            </a>
+            <a
+              href="https://github.com/neda-vaheb"
+              class="project-link"
+              target="_blank"
+              rel="noopener"
+              data-fa="مشاهده در GitHub ↗"
+              data-en="View on GitHub ↗"
+              >مشاهده در GitHub ↗</a
+            >
+          </div>
+
+          <div class="project-card">
+            <div class="project-top">
+              <span class="project-tag">WordPress</span>
+            </div>
+            <h3
+              class="project-name"
+              data-fa="پروژه‌های وردپرسی"
+              data-en="WordPress Projects"
+            >
+              پروژه‌های وردپرسی
+            </h3>
+            <p
+              class="project-desc"
+              data-fa="شامل molarsis، gapatour، miemalekpour، Haamidandan و پروژه‌های دیگر"
+              data-en="Including molarsis, gapatour, miemalekpour, Haamidandan and more"
+            >
+              شامل <a href="https://molarsis.com" target="_blank">molarsis </a>،<a href="https://gapatour.com/en" target="_blank">gapatour</a> ،<a href="https://hdskala.com" target="_blank">Haamidandan</a>  و پروژه‌های
+              دیگر
+            </p>
+            <span
+              class="project-link muted"
+              data-fa="پروژه‌های کلاینت"
+              data-en="Client Projects"
+              >پروژه‌های کلاینت</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section section-tinted">
+      <div class="container">
+        <h2 class="section-title" data-fa="تحصیلات" data-en="Education">
+          تحصیلات
+        </h2>
+        <div class="edu-grid">
+          <div class="edu-item">
+            <span class="edu-year">۱۳۹۰ – ۱۳۹۴</span>
+            <h3
+              class="edu-degree"
+              data-fa="کارشناسی علوم کامپیوتر"
+              data-en="B.Sc. Computer Science"
+            >
+              کارشناسی علوم کامپیوتر
+            </h3>
+            <p
+              class="edu-school"
+              data-fa="دانشگاه خوارزمی — معدل ۱۷/۲۰"
+              data-en="Kharazmi University — GPA 17/20"
+            >
+              دانشگاه خوارزمی — معدل ۱۷/۲۰
+            </p>
+          </div>
+          <div class="edu-item">
+            <span
+              class="edu-year"
+              data-fa="۱۴۰۲ – اکنون"
+              data-en="2023 – Present"
+              >۱۴۰۲ – اکنون</span
+            >
+            <h3
+              class="edu-degree"
+              data-fa="دوره‌های آنلاین پیشرفته"
+              data-en="Advanced Online Courses"
+            >
+              دوره‌های آنلاین پیشرفته
+            </h3>
+            <p class="edu-school">Coursera · Codecademy · Botostart · CS50</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container container-narrow">
+        <h2 class="section-title" data-fa="تماس" data-en="Contact">تماس</h2>
+        <p
+          class="contact-intro"
+          data-fa="برای همکاری، پروژه‌های فریلنس یا هر سوالی در دسترسم باشید."
+          data-en="Available for collaboration, freelance projects, or just to say hello."
+        >
+          برای همکاری، پروژه‌های فریلنس یا هر سوالی در دسترسم باشید.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:neda.nv.dev@gmail.com" class="contact-item">
+            <span class="contact-label" data-fa="ایمیل" data-en="Email"
+              >ایمیل</span
+            >
+            <span class="contact-value">neda.nv.dev@gmail.com</span>
+          </a>
+          <a href="tel:+989195316738" class="contact-item">
+            <span class="contact-label" data-fa="تلفن" data-en="Phone"
+              >تلفن</span
+            >
+            <span class="contact-value" dir="ltr">+98 919 531 6738</span>
+          </a>
+          <a
+            href="https://github.com/neda-vaheb"
+            target="_blank"
+            rel="noopener"
+            class="contact-item"
+          >
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">neda-vaheb ↗</span>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/neda-vaheb-6a7aa025a/"
+            target="_blank"
+            rel="noopener"
+            class="contact-item"
+          >
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">neda-vaheb ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <span
+        data-fa="طراحی و توسعه توسط ندا واهب"
+        data-en="Designed & developed by Neda Vaheb"
+        >طراحی و توسعه توسط ندا واهب</span
+      >
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
